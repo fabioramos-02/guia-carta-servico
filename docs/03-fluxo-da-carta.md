@@ -1,9 +1,13 @@
 # Como a carta anda no CMS
 
 ```
-Coordenador escreve  →  Gerente envia  →  Aprovador Central (CGE) aprova  →  Portal
-                                       ↘  devolve com apontamentos  →  Pendente de correção  →  volta ao Gerente
+Gerente escreve (Coordenador ajuda)  →  Gerente envia  →  Aprovador Central (CGE) aprova  →  Portal
+                                                       ↘  devolve com apontamentos  →  Pendente de correção  →  volta ao Gerente
 ```
+
+O **Gerente** é o Gerente de Serviços da Resolução CGE/MS 103/2024 (arts. 7º e 8º): responde pela carta do órgão,
+escreve, cria nova versão e envia. O Coordenador ajuda no rascunho. Fonte dos perfis: repositório
+`padrao-servicos-plataforma`, `docs/liberacao-modulos.md` (16/12/2026).
 
 | Situação | Quem age |
 |---|---|

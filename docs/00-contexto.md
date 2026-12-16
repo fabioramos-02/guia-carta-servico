@@ -32,8 +32,8 @@
 
 | Trilha | O que a pessoa faz no dia a dia |
 |---|---|
-| Coordenador | Escreve e corrige a carta em linguagem simples |
-| Gerente | Envia para aprovação, cuida das unidades e dos dados do órgão |
+| Coordenador | Ajuda a escrever e corrigir a carta em linguagem simples |
+| Gerente | Responde pela carta: escreve, envia para aprovação, cuida das unidades e dos dados do órgão |
 | Aprovador Central (CGE) | Aprova ou devolve a carta e abre a revisão periódica |
 | Administrador (SETDIG) | Usuários, órgãos e categorias |
 | Equipe técnica do órgão | Cria serviços no Orquestrador, X-Forms e X-Flows (fora deste guia) |

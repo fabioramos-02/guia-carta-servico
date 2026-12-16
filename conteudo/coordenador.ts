@@ -6,7 +6,7 @@ import type { Perfil } from "./tipos";
 export const coordenador: Perfil = {
   id: "coordenador",
   nome: "Coordenador",
-  resumo: "Escreve e corrige as cartas de serviço do órgão. Quem envia para aprovação é o Gerente.",
+  resumo: "Ajuda a escrever e corrigir as cartas de serviço do órgão. Quem responde pela carta e envia para aprovação é o Gerente.",
   situacao: "pronto",
   pode: [
     "Ver as cartas dos órgãos em que atua",
